@@ -7,7 +7,7 @@ services:
       POSTGRES_PASSWORD: growthos
       POSTGRES_DB: growthos
     ports:
-      - "5432:5432"
+      - "127.0.0.1:5432:5432"  # localhost only: the default credentials must not be reachable from the network
     volumes:
       - pgdata:/var/lib/postgresql/data
 volumes:
